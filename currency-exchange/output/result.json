@@ -1,0 +1,9 @@
+{
+  "type": "exchange_rate",
+  "from": "USD",
+  "to": "CAD",
+  "amount": 100.0,
+  "rate": 136.91,
+  "date": "2026-05-13",
+  "fetched_at": "2026-05-13T23:45:31.671743"
+}

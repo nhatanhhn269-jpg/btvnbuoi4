@@ -1,0 +1,44 @@
+{
+  "type": "profit_loss",
+  "base_currency": "USD",
+  "compare_date": "2025-01-01",
+  "holdings": [
+    {
+      "currency": "EUR",
+      "amount": 1000.0,
+      "rate_past": 1.0389,
+      "rate_now": 1.1702,
+      "value_past": 1038.9,
+      "value_now": 1170.2,
+      "profit_loss": 131.3,
+      "profit_loss_pct": 12.6384
+    },
+    {
+      "currency": "JPY",
+      "amount": 50000.0,
+      "rate_past": 0.00637,
+      "rate_now": 0.00633,
+      "value_past": 318.5,
+      "value_now": 316.5,
+      "profit_loss": -2.0,
+      "profit_loss_pct": -0.6279
+    },
+    {
+      "currency": "GBP",
+      "amount": 800.0,
+      "rate_past": 1.2529,
+      "rate_now": 1.351,
+      "value_past": 1002.32,
+      "value_now": 1080.8,
+      "profit_loss": 78.48,
+      "profit_loss_pct": 7.8298
+    }
+  ],
+  "total_past": 2359.72,
+  "total_now": 2567.5,
+  "total_profit_loss": 207.78,
+  "total_profit_loss_pct": 8.8053,
+  "best_performer": "EUR",
+  "worst_performer": "JPY",
+  "fetched_at": "2026-05-15T00:08:08.863875"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "portfolio_tracker",
+  "base_currency": "USD",
+  "rate_date": "2026-05-14",
+  "holdings": [
+    {
+      "currency": "EUR",
+      "amount": 1000.0,
+      "rate": 1.1702,
+      "value_in_base": 1170.2,
+      "weight_pct": 45.58
+    },
+    {
+      "currency": "JPY",
+      "amount": 50000.0,
+      "rate": 0.00633,
+      "value_in_base": 316.5,
+      "weight_pct": 12.33
+    },
+    {
+      "currency": "GBP",
+      "amount": 800.0,
+      "rate": 1.351,
+      "value_in_base": 1080.8,
+      "weight_pct": 42.1
+    }
+  ],
+  "total_value": 2567.5,
+  "fetched_at": "2026-05-15T00:07:55.344404"
+}

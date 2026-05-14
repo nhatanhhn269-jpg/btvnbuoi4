@@ -1,0 +1,14 @@
+{
+  "type": "trend_analysis",
+  "from": "USD",
+  "to": "EUR",
+  "days_analyzed": 180,
+  "current_rate": 0.85455,
+  "ma7": 0.8514514285714284,
+  "ma30": 0.8541873333333335,
+  "volatility": "trung bình",
+  "trend": "giảm",
+  "change_pct": -0.4624,
+  "recommendation": "CHỜ THÊM",
+  "fetched_at": "2026-05-15T00:14:34.695996"
+}
